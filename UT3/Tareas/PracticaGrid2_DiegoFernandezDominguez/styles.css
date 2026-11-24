@@ -1,0 +1,244 @@
+header{
+    background-image: url(images/fondo-cabecera.png);
+    height: 80vh;
+}
+
+.titulo {
+    text-align: center;
+}
+
+.titulo-superior {
+    color: orange;
+}
+
+.titulo-inferior {
+    color: white;
+}
+
+.header-menu {
+    display: flex;
+    flex-direction: row;
+    background-color: rgba(61, 39, 16, 0.952);
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    justify-content: space-between;
+    padding: 1vh 20vw 1vh;
+}
+
+.eslogan-header {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    background-color: rgba(61, 39, 16, 0.952);
+    text-align: center;
+    width: 30%;
+    height: 30vh;
+    border-radius: 10px;
+    margin-top: 7vh;
+    justify-content: space-evenly;
+    margin-left: 7vh;
+    color: white;
+}
+
+.parrafo-dejate-sorprender {
+    color: orange;
+    font-weight: bolder;
+}
+
+.parrafo-te-gustara {
+    color: white;
+    font-size: 40px;
+}
+
+.boton-visitanos {
+    margin-top: 5%;
+    width: 40%;
+    top: 3vh;
+    height: 4vh;
+    align-self: center;
+    background-color: orange;
+    border: none;
+    border-radius: 10px;
+    position: relative;
+}
+
+.contenedor-padre-mas-vendido {
+    display: flex;
+    flex-direction: column;
+    background-image: url(images/bg-img1.jpg);
+    padding-bottom: 3vh;
+}
+
+.contenedor-padre-seccion span{
+    margin-top: 4vh;
+    margin-bottom: 2vh;
+}
+
+.titulo-apartado{
+    font-size: 30px;
+    text-align: center;
+    font-weight: bolder;
+}
+
+.contenedor-mas-vendidos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 0 10% 0;
+}
+
+.tarjeta-productos {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: rgba(255, 255, 255, 0.486);
+    border-radius: 15px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.tarjeta-productos h3{
+    font-size: 22px;
+}
+
+.contenedor-imagen-producto{
+    width: 100%;
+}
+
+.contenedor-imagen-producto img{
+    border-radius: 10px;
+    max-width: 50%;
+    height: auto;
+}
+
+.boton-tarjeta-producto{
+    margin-top: 5%;
+    width: 40%;
+    height: 4vh;
+    align-self: center;
+    background-color: orange;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 1vh;
+}
+
+.contenedor-padre-presentacion{
+    background-image: url(images/bg-img2.jpg);
+    height: 80vh;
+}
+
+.contenedor-imagen-presentacion {
+    position: absolute;
+}
+
+.contenedor-imagen-presentacion img{
+    max-width: 75%;
+    height: auto;
+}
+
+/* MENU */
+.contenedor-padre-menu {
+    background-color: orange;
+}
+
+.contenedor-menu {
+    border: 10px double black;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 0 10% 0;
+    padding-bottom: 5vh;
+}
+
+.menu-lateral h3 {
+    text-align: center;
+}
+
+.tarjeta-menu {
+    display: flex;
+    flex-direction: column;
+    
+    text-align: left;
+}
+
+.menu-nombre-precio {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.contenedor-padre-menu {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 4vh;
+}
+
+.separacion-menu{
+    border-top: 3px dotted black;
+}
+
+.menu-lateral {
+    margin-right: 2vw;
+    margin-left: 2vw;
+}
+
+.contenedor-imagen-collage{
+    opacity: 50%;
+}
+
+.contenedor-imagen-collage img{
+    width: 100%;
+    height: 100%;
+}
+
+.contenedor-padre-collage {
+    display: grid;
+    height: 6   0vh;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    background-color: black;
+}
+
+.contenedor-padre-ubicacion {
+    height: 35vh;
+    padding-top: 5vh;
+}
+
+.contenedor-ubicacion{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.contenedor-ubicacion span{
+    margin: 0;
+}
+
+.contenedor-direccion{
+    display: flex;
+    flex-direction: column;
+}
+
+.contenedor-horarios{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.enlace-direccion {
+    color: blue;
+    font-weight: bold;
+}
+
+.contenedor-direccion ul {
+    list-style-type: none;
+}
+
+.contenedor-mapa {
+    height: 40vh;
+    background-image: url(images/mapa.png);
+    background-repeat: repeat;
+}
