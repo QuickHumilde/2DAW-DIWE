@@ -1,0 +1,5 @@
+responsive: 1.5 pt
+calendario: 3 pt
+pelicula: 2.5 pt
+header + hero: 2pt
+tarjeta: 0.5 pt
