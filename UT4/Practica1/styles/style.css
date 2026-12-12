@@ -1,0 +1,140 @@
+:root {
+    --color-naranja: #ea993b;
+}
+
+body {
+    background-color: white;
+}
+
+/* HEADER */
+
+.header-container {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.888)),url("../images/header-background.jpg");    background-size: cover;
+    background-position: center;
+}
+
+.header-imagen-logo {
+    width: 15vw
+}
+
+.header-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-links a{
+    text-decoration: none;
+}
+
+.header-redes-logos {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.header-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    min-height: 75vh;
+}
+
+.header-hero h1{
+    font-weight: normal;
+    font-size: 4rem;
+}
+
+.header-hero p{
+    padding: 0vh 25vw 0vh ;
+    font-size: 16px;
+}
+
+.header-button {
+    background-color: var(--color-naranja);
+    color: black;
+}
+
+.imagen-header {
+    border-radius: 25px;
+}
+
+.header-imagen-reunion {
+    width: 50%;
+}
+
+/* FORM */
+
+.form-container {
+    min-height: 60vh;
+    background-color: var(--color-naranja);
+}
+
+.form-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-texto {
+    width: 75%;
+    color: black;
+}
+
+.form-beneficios::before {
+    content: "~ ";
+}
+
+.form-formulario {
+    display: flex;
+}
+
+.form-formulario form{
+    width: 100%;
+}
+
+.form-button {
+    background-color: transparent;
+    color: black;
+    border: 1px solid black;
+    width: 75%;
+    height: 5vh;
+}
+
+.campo-formulario {
+    background-color: white;
+    border: none;
+    height: 5svh;
+    width: 75%;
+}
+
+/* Video */
+
+.video-container {
+    height: 50vh;
+}
+
+.video-imagen-contenedor-padre {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.video-imagen-contenedor {
+    width: 60%;
+}
+
+.video-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.video-imagen {
+    border-radius: 25px;
+}
