@@ -3,7 +3,7 @@
 }
 
 body {
-    background-color: white;
+    background-color: rgb(211, 222, 232);
 }
 
 /* HEADER */
@@ -82,11 +82,6 @@ body {
     width: 75%;
     color: black;
 }
-
-.form-beneficios::before {
-    content: "~ ";
-}
-
 .form-formulario {
     display: flex;
 }
@@ -106,14 +101,14 @@ body {
 .campo-formulario {
     background-color: white;
     border: none;
-    height: 5svh;
+    height: 5vh;
     width: 75%;
 }
 
 /* Video */
 
 .video-container {
-    height: 50vh;
+    height: 60vh;
 }
 
 .video-imagen-contenedor-padre {
@@ -121,7 +116,6 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    
 }
 
 .video-imagen-contenedor {
@@ -137,4 +131,138 @@ body {
 
 .video-imagen {
     border-radius: 25px;
+}
+
+/* Beneficios */
+
+.beneficios-container {
+    min-height: 60vh;
+    align-content: center;
+    padding: 0 5vw;
+}
+
+.beneficios-titulo {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 5vh;
+}
+
+.titulo-beneficio {
+    font-weight: bold;
+}
+
+.beneficio-numero {
+    background-color: var(--color-naranja);
+    border-radius: 50%;
+    width: 3rem;
+    height: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+}
+
+/* Resumen */
+
+.resumen-container {
+    padding: 0 5vw;
+}
+
+.resumen-titulo h2{
+    margin-bottom: 5vh;
+}
+
+.resumen-titulo h2{
+    font-weight: bold;
+    text-align: center;
+}
+
+.resumen-contenedor {
+    background-color: rgb(223, 235, 245);
+}
+
+.resumen-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 15vh;
+    margin: 2vh 5vw;
+}
+
+.resumen-item h2{
+    font-weight: bolder;
+}
+
+.resumen-item p{
+    font-size: 18px;
+}
+
+.resumen-borde {
+    border-bottom: 1px solid rgb(115, 121, 127);
+}
+
+/* Expertos */
+    
+.elevate-container{
+    height: 60vh;
+} 
+
+.imagen-elevate-container-padre {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagen-elevate-container {
+    width: 60%;
+}
+
+.elevate-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.imagen-elevate {
+    border-radius: 25px;
+}
+
+/* Join */
+
+.join-container {
+    width: 90%;
+    margin: 5vh auto;
+    min-height: 40vh;
+    border-radius: 25px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7)), url("../images/invitation-background.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.join-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 1.5vh;
+    padding: 0 15vw;
+}
+
+.join-texto h2 {
+    font-weight: bold;
+    color: white;
+}
+
+.join-texto p {
+    color: white;
+}
+
+.join-button {
+    background-color: var(--color-naranja);
+    color: black;
+    border: none;
+    padding: 0.75rem 2rem;
 }
