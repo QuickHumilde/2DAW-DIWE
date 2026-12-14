@@ -6,10 +6,16 @@ body {
     background-color: rgb(211, 222, 232);
 }
 
+.bi {
+    color: var(--color-naranja);
+    font-size: 50px;
+}
+
 /* HEADER */
 
 .header-container {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.888)),url("../images/header-background.jpg");    background-size: cover;
+    background-image: url("../images/header-background.jpg");    
+    background-size: cover;
     background-position: center;
 }
 
@@ -25,6 +31,16 @@ body {
 
 .header-links a{
     text-decoration: none;
+}
+
+.contenedor-imagen-redes-header{
+    background-color: var(--color-naranja);
+    border-radius: 50%;
+}
+
+.header-icon {
+    color: white;
+    font-size: 20px;
 }
 
 .header-redes-logos {
@@ -236,7 +252,7 @@ body {
     margin: 5vh auto;
     min-height: 40vh;
     border-radius: 25px;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.7)), url("../images/invitation-background.jpg");
+    background-image: url("../images/invitation-background.jpg");
     background-size: cover;
     background-position: center;
 }
@@ -265,4 +281,70 @@ body {
     color: black;
     border: none;
     padding: 0.75rem 2rem;
+}
+
+/* Takeaway */
+
+.takeaways-titulo{
+    text-align: center;
+}
+
+.takeaway-card {
+    background-color: rgb(223, 235, 245);
+    min-height: 30vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    margin-bottom: 2vh;
+}
+
+
+/* SUBSCRIBE */
+
+.subscribe-container {
+    min-height: 40vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0vh 20vw;
+    gap: 20px;
+}
+
+.subscribe-container h2, span{
+    text-align: center;
+}
+
+.subscribe-input-text {
+    background-color: transparent;
+    border: 1px solid grey;
+    height: 5vh;
+    width: 75%;
+}
+
+/* FOOTER */
+
+.footer-contenedor {
+    background-color: rgb(25, 25, 26);
+    min-height: 40vh;
+    display: flex;
+    flex-direction: row;
+    align-items: top;
+    padding: 5vh 10vw;
+}
+
+.footer-enlacer {
+    display: flex;
+    flex-direction: column;
+}
+
+.enlace-footer{
+    color: var(--color-naranja);
+}
+
+.footer-icon {
+    color: white;
+    font-size: 40px;
 }
