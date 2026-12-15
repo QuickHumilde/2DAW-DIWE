@@ -1,0 +1,40 @@
+body {
+    background-color: white;
+}
+
+/* HEADER */
+
+.header-contenedor-superior {
+    align-items: center;
+}
+
+.logotipo-header-contenedor {
+    width: 10vw;
+    height: auto;
+}
+
+.navbar {
+    background-color: white;
+}
+
+.enlace-header {
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* HEADER INFERIOR */
+
+.header-contenedor-inferior {
+    margin-top: 10vh;
+}
+
+.titulo-header-inferior {
+    font-size: 3rem;
+}
+
+.titulo-header-inferior b{
+    color: blue;
+}
+
+/* Creation */
