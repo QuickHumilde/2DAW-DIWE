@@ -2,6 +2,31 @@ body {
     background-color: white;
 }
 
+:root {
+    --color-fucsia: rgb(149, 8, 111);
+    --color-blue: rgb(23, 21, 189);
+}
+
+b {
+    color: var(--color-fucsia);
+}
+
+.blue-bold b {
+    color: var(--color-blue);
+}
+
+.background-light-grey {
+    background-color: #ededed;
+}
+
+.button-fucsia {
+    background-color: var(--color-fucsia);
+}
+
+.imagen-radius {
+    border-radius: 30px;
+}
+
 /* HEADER */
 
 .header-contenedor-superior {
@@ -33,8 +58,16 @@ body {
     font-size: 3rem;
 }
 
-.titulo-header-inferior b{
-    color: blue;
+/* SERVICES */
+
+.section-icon {
+    color: var(--color-fucsia);
 }
 
-/* Creation */
+/* PROJECT */
+
+.imagen-project{
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+}
