@@ -5,11 +5,16 @@ body {
 :root {
     --color-fucsia: rgb(149, 8, 111);
     --color-blue: rgb(23, 21, 189);
+    --color-dark-blue: rgb(12, 10, 94);
     --color-pink: rgb(181, 60, 157);
 }
 
 b {
     color: var(--color-fucsia);
+}
+
+h3, h4 {
+    color: var(--color-dark-blue);
 }
 
 .blue-bold b {
@@ -21,7 +26,11 @@ b {
 }
 
 .button-fucsia {
-    background-color: var(--color-fucsia);
+    --bs-btn-bg: var(--color-fucsia);
+}
+
+.button-blue {
+    --bs-btn-bg: var(--color-blue);
 }
 
 .imagen-radius {
@@ -32,7 +41,7 @@ b {
 
 .header-contenedor-superior {
     align-items: center;
-}
+}   
 
 .logotipo-header-contenedor {
     width: 10vw;
@@ -75,6 +84,16 @@ b {
 
 /* REVIEWS */
 
+.reviews-container {
+    min-height: 50vh;
+}
+
 .icon-arrow-reviews {
     color: var(--color-pink);
+}
+
+.photo-reviews {
+    max-width: 100px;
+    height: auto;
+    border-radius: 50%;
 }
