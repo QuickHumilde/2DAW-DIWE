@@ -3,7 +3,7 @@ body {
 }
 
 :root {
-    --color-fucsia: rgb(149, 8, 111);
+    --color-fucsia: rgb(174, 12, 131);
     --color-blue: rgb(23, 21, 189);
     --color-dark-blue: rgb(12, 10, 94);
     --color-pink: rgb(181, 60, 157);
@@ -13,7 +13,7 @@ b {
     color: var(--color-fucsia);
 }
 
-h3, h4 {
+h3, h4, .footer-icon {
     color: var(--color-dark-blue);
 }
 
@@ -58,6 +58,10 @@ h3, h4 {
     text-align: center;
 }
 
+.header-fucsia {
+    color: var(--color-fucsia);
+}
+
 /* HEADER INFERIOR */
 
 .header-contenedor-inferior {
@@ -66,6 +70,15 @@ h3, h4 {
 
 .titulo-header-inferior {
     font-size: 3rem;
+}
+
+/* SECTIONS IMAGES */
+
+.sections-half-image img {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
 }
 
 /* SERVICES */
@@ -78,7 +91,7 @@ h3, h4 {
 
 .imagen-project{
     width: 100%;
-    max-height: 250px;
+    height: 250px;
     object-fit: cover;
 }
 

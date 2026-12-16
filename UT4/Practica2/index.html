@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,13 +11,15 @@
 </head>
 <body>
     <div class="container-fluid">
+
+        <!--No consigo convertirlo en menu hamburguesa-->
         <header>
             <nav class="navbar navbar-expand-lg">
                 <div class="container-fluid">
                     <a class="navbar-brand logotipo-header-contenedor" href="#">
-                        <img class="img-fluid" src="./images/Logo_Corte_Inglés.svg">
+                        <img class="img-fluid" src="./images/logotipo.png">
                     </a>
-            
+
                     <div class="nav">
                         <a class="nav-link enlace-header" href="#">Home</a>
                         <a class="nav-link enlace-header" href="#">Details</a>
@@ -24,70 +27,82 @@
                         <a class="nav-link enlace-header" href="#">Projects</a>
                         <button class="header-button btn-outline rounded-pill btn-lg theme-danger">Contact Us</button>
                     </div>
-            
                 </div>
             </nav>
 
-            <div class="row header-contenedor-inferior container">
-                <div class="col-7">
+        <!--Responsive full-->
+        <div class="container py-12 lg:px-12">
+            <div class="row align-items-center py-12 lg:px-12">
+                <div class="col-12 text-center lg:text-start lg:col-5 px-5 lg:px-0">
                     <h3 class="fg-4 titulo-header-inferior blue-bold">The <b>Perfect</b> Office Space</h3>
                     <p class="fg-3">We specialize in transforming office spaces into inspiring and functional enviroments. Let us bring your vision to life</p>
                     <button class="btn-solid rounded-pill btn-lg button-blue">More Details</button>
                     <button class="header-button btn-outline rounded-pill btn-lg theme-danger">Contact Us</button>
                 </div>
-                <div class="col-5 imagen-header-inferior-contenedor">
+
+                <div class="col-12 mt-8 lg:mt-0 lg:col-6 d-flex justify-content-center">
                     <img class="img-fluid" src="./images/office-desk-with-woman-on-side.png">
                 </div>
             </div>
+        </div>        
         </header>
 
+        <!--Responsive full-->
         <section class="Estadisticas">
-            <div class="row container py-12">
-                <div class="col-3">
-                    <h3 class="fg-primary fs-5xl text-center">328</h3>
-                    <p class="fg-4 text-center">Happy Customers</p>
-                </div>
+            <div class="container">
+                <div class="row py-12">
+                    <div class="col-6 md:col-3">
+                        <h3 class="fg-primary fs-5xl text-center">328</h3>
+                        <p class="fg-4 text-center">Happy Customers</p>
+                    </div>
 
-                <div class="col-3">
-                    <h3 class="fg-primary fs-5xl text-center">285</h3>
-                    <p class="fg-4 text-center">Issues Solved</p>
-                </div>
+                    <div class="col-6 md:col-3">
+                        <h3 class="fg-primary fs-5xl text-center">285</h3>
+                        <p class="fg-4 text-center">Issues Solved</p>
+                    </div>
 
-                <div class="col-3">
-                    <h3 class="fg-primary fs-5xl text-center">159</h3>
-                    <p class="fg-4 text-center">Good Reviews</p>
-                </div>
+                    <div class="col-6 md:col-3">
+                        <h3 class="fg-primary fs-5xl text-center">159</h3>
+                        <p class="fg-4 text-center">Good Reviews</p>
+                    </div>
 
-                <div class="col-3">
-                    <h3 class="fg-primary fs-5xl text-center">128</h3>
-                    <p class="fg-4 text-center">Case Studies</p>
+                    <div class="col-6 md:col-3">
+                        <h3 class="fg-primary fs-5xl text-center">128</h3>
+                        <p class="fg-4 text-center">Case Studies</p>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!--Responsive full-->
         <section class="CreatingInspiring">
-            <div class="row container-fluid background-light-grey text-center py-12 d-flex justify-content-center">
-                <div class="col-6">
-                    <h4 class="fg-danger">Creating Inspiring Office Spaces</h4>
-                    <p class="fg-4">At our company, designing office spaces is or passion. We take pride in our completed projects that reflect our dedication and expertise in creating functional and aesthetically pleasing work enviroments</p>
+            <div class="container-fluid background-light-grey">
+                <div class="container">
+                    <div class="row text-center py-12 d-flex justify-content-center">
+                        <div class="col-12 lg:col-6">
+                            <h4 class="header-fucsia">Creating Inspiring Office Spaces</h4>
+                            <p class="fg-4">At our company, designing office spaces is or passion. We take pride in our completed projects that reflect our dedication and expertise in creating functional and aesthetically pleasing work enviroments</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!--Responsive full-->
         <section class="CreatingUnique">
             <div class="container py-12 px-12">
                 <div class="row align-items-center">
-                    <div class="col-5 container d-flex justify-content-end">
-                        <img class="img-fluid rounded ms-auto" src="./images/woman-with-phone.png">
+                    <div class="col-12 lg:col-5 d-flex justify-content-center lg:justify-content-end sections-half-image">
+                        <img class="img-fluid rounded" src="./images/woman-with-phone.png">
                     </div>
 
-                    <div class="col-6">
+                    <div class="col-12 lg:col-6">
                         <h3 class="fg-4 blue-bold">Create <b>Unique</b> Office Spaces</h3>
                         <ul class="fg-4">
-                            <li>Our approach ensures that every office space is tailored to the unique needs and preferences of our clients. No two spaces look the same.</li>
-                            <li>We pay attention to every detail, ensuring that the design elements, furniture, and decor create a harmonious and inspiring atmosphere.</li>
-                            <li>Our team of experts guarantees that your office space will be a reflection of your brand identity and company culture.</li>
-                            <li>Existence as discourse is. Pleasure friendly at marriage blessing or should</li>
+                            <li class="py-4">Our approach ensures that every office space is tailored to the unique needs and preferences of our clients. No two spaces look the same.</li>
+                            <li class="py-4">We pay attention to every detail, ensuring that the design elements, furniture, and decor create a harmonious and inspiring atmosphere.</li>
+                            <li class="py-4">Our team of experts guarantees that your office space will be a reflection of your brand identity and company culture.</li>
+                            <li class="py-4">Existence as discourse is. Pleasure friendly at marriage blessing or should</li>
                         </ul>
                         <button class="btn-solid rounded-pill btn-lg button-blue">Get Started</button>
                     </div>
@@ -95,43 +110,48 @@
             </div>
         </section>
 
-        <section class="services">
+        <!--Responsive full-->
+        <section class="Services">
             <div class="container-fluid background-light-grey">
-                <div class="row px-12 py-12">
-                    <div class="col-5 container text-left">
-                        <h3 class="fg-4"><b>Services</b> that we offer</h3>
-                        <p class="fg-4">At our company, we provide a wide range of services to meet all your office design needs. With our expertise and attention to detail, we ensure that every aspect of your office space is carefully considered and executed.</p>
-                    </div>
-                    <div class="container col-7">
-                        <div class="row">
-                            <div class="col-4 text-center d-flex flex-column">
-                                <i class="bi bi-rocket fs-5xl section-icon"></i>
-                                <span class="fg-4 fw-bold">Space Analysis & Planning</span>
-                            </div>
+                <div class="container">
+                    <div class="row px-12 py-12">
+                        <div class="col-12 lg:col-5 text-center lg:text-start">
+                            <h3 class="fg-4"><b>Services</b> that we offer</h3>
+                            <p class="fg-4">At our company, we provide a wide range of services to meet all your office design needs. With our expertise and attention to detail, we ensure that every aspect of your office space is carefully considered and executed.</p>
+                        </div>
+                        <div class="col-12 lg:col-7 ">
 
-                            <div class="col-4 text-center d-flex flex-column">
-                                <i class="bi bi-clock fs-5xl section-icon"></i>
-                                <span class="fg-4 fw-bold">Space Analysis & Planning</span>
-                            </div>
+                            <!--No consigo quitar el borde cuando sea md o lg-->
+                            <div class="row d-flex">
+                                <div class="col-12 pb-6 md:col-4 lg:pb-0 text-center d-flex flex-column">
+                                    <i class="bi bi-rocket fs-5xl section-icon"></i>
+                                    <span class="fg-4 fw-bold">Space Analysis & Planning</span>
+                                </div>
 
-                            <div class="col-4 text-center d-flex flex-column">
-                                <i class="bi bi-chat fs-5xl section-icon"></i>
-                                <span class="fg-4 fw-bold">Space Analysis & Planning</span>
-                            </div>
+                                <div class="col-12 pb-6 md:col-4 lg:pb-0 text-center d-flex flex-column">
+                                    <i class="bi bi-clock fs-5xl section-icon"></i>
+                                    <span class="fg-4 fw-bold">Space Analysis & Planning</span>
+                                </div>
 
-                            <div class="col-4 text-center d-flex flex-column">
-                                <i class="bi bi-tools fs-5xl section-icon"></i>
-                                <span class="fg-4 fw-bold">Space Analysis & Planning</span>
-                            </div>
+                                <div class="col-12 pb-6 md:col-4 lg:pb-0 text-center d-flex flex-column">
+                                    <i class="bi bi-chat fs-5xl section-icon"></i>
+                                    <span class="fg-4 fw-bold">Space Analysis & Planning</span>
+                                </div>
 
-                            <div class="col-4 text-center d-flex flex-column">
-                                <i class="bi bi-circle fs-5xl section-icon"></i>
-                                <span class="fg-4 fw-bold">Space Analysis & Planning</span>
-                            </div>
+                                <div class="col-12 pb-6 md:col-4 lg:pb-0 text-center d-flex flex-column">
+                                    <i class="bi bi-tools fs-5xl section-icon"></i>
+                                    <span class="fg-4 fw-bold">Space Analysis & Planning</span>
+                                </div>
 
-                            <div class="col-4 text-center d-flex flex-column">
-                                <i class="bi bi-bar-chart-line fs-5xl section-icon"></i>
-                                <span class="fg-4 fw-bold">Space Analysis & Planning</span>
+                                <div class="col-12 pb-6 md:col-4 lg:pb-0 text-center d-flex flex-column">
+                                    <i class="bi bi-circle fs-5xl section-icon"></i>
+                                    <span class="fg-4 fw-bold">Space Analysis & Planning</span>
+                                </div>
+
+                                <div class="col-12 pb-6 md:col-4 lg:pb-0 text-center d-flex flex-column">
+                                    <i class="bi bi-bar-chart-line fs-5xl section-icon"></i>
+                                    <span class="fg-4 fw-bold">Space Analysis & Planning</span>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -139,139 +159,170 @@
             </div>
         </section>
 
+        <!--Responsive full-->
         <section class="EnhancedProductivity">
-            <div class="container">
-                <div class="row align-items-center py-12 px-12">
-                    <div class="col-6">
+            <div class="container py-12 lg:px-12">
+                <div class="row align-items-center py-12 lg:px-12">
+                    <div class="col-12 text-center lg:col-6 lg:text-start">
                         <h3 class="fg-4 blue-bold"> Transform Your Wokspace For Enhanced <b>Productivity</b></h3>
                         <p class="fg-4">A thoughtfully designed and well-organized office space has a profound impact on productivity and employee satisfaction. It sets the stage for seamless collaboration, efficient workflows, and creative inspiration. At our company, we specialize in creating tailored office environments that maximize productivity and elevate the overall work experience.</p>
                         <button class="btn-solid rounded-pill btn-lg button-blue">Get Started</button>
                     </div>
 
-                    <div class="col-6 d-flex justify-content-start">
+                    <div class="col-12 mt-8 lg:mt-0 lg:col-5 d-flex justify-content-center sections-half-image">
                         <img class="img-fluid rounded" src="./images/woman-working-on-laptops.png">
-                    </div>
+                    </div>  
                 </div>
             </div>
         </section>
 
+        <!--Responsive full-->
         <section class="GetQuote">
-            <div class="container-fluid text-center background-light-grey py-12">
-                <div class="row d-flex justify-content-center">
-                    <div class="col-6">
-                        <h4 class="fg-4">Our team of highly skilled designers and interior construction workers can deliver above your level of expectations</h4>
-                        <button class="btn-solid rounded-pill btn-lg button-fucsia mt-3">Get Quote</button>
+            <div class="container-fluid text-center background-light-grey">
+                <div class="container">
+                    <div class="row d-flex justify-content-center py-12">
+                        <div class="col-12 lg:col-6">
+                            <h4 class="fg-4">Our team of highly skilled designers and interior construction workers can deliver above your level of expectations</h4>
+                            <button class="btn-solid rounded-pill btn-lg button-fucsia mt-3">Get Quote</button>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!--Responsive full-->
         <section class="Projects">
             <div class="container">
                 <div class="row py-12">
                     <h3 class="fw-bold fg-4 text-center">Some Of Our <b>Projects</b></h3>
-                    <div class="col-4 py-12">
+                    <div class="col-12 md:col-4 py-6 md:py-12">
                         <img class="img-fluid rounded imagen-project imagen-radius" src="./images/color-stickers.png">
-                        <h4 class="fg-4 py-4">Office space for banking</h4>
-                        <span class="fg-3">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, impedit. <a>Read More</a></span>
+                        <h4 class="fg-4 py-4 px-4">Office space for banking</h4>
+                        <p class="fg-3 px-4">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, impedit. <a href="">Read More</a></p>
                     </div>
-                    <div class="col-4 py-12">
+                    <div class="col-12 md:col-4 py-4 md:py-12">
                         <img class="img-fluid rounded imagen-project imagen-radius" src="./images/pencils.png">
                         <h4 class="fg-4 py-4">Planning and design for startup</h4>
-                        <span class="fg-3">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, impedit. <a>Read More</a></span>
+                        <p class="fg-3">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, impedit. <a href="">Read More</a></p>
                     </div>
-                    <div class="col-4 py-12">
+                    <div class="col-12 md:col-4 py-4 md:py-12">
                         <img class="img-fluid imagen-project imagen-radius" src="./images/calculator.png">
                         <h4 class="fg-4 py-4">Color & materials update</h4>
-                        <span class="fg-3">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, impedit. <a>Read More</a></span>
+                        <p class="fg-3">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, impedit. <a href="">Read More</a></p>
                     </div>
-                    
-                    <div class="col-4 py-4">
+
+                    <div class="col-12 md:col-4 py-4 md:py-4">
                         <img class="img-fluid rounded imagen-project imagen-radius" src="./images/weird-horse.png">
                         <h4 class="fg-4 py-4">Analysis and floor design</h4>
-                        <span class="fg-3">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, impedit. <a>Read More</a></span>
+                        <p class="fg-3">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, impedit. <a href="">Read More</a></p>
                     </div>
-                    <div class="col-4 py-4">
+                    <div class="col-12 md:col-4 py-4 md:py-4">
                         <img class="img-fluid rounded imagen-project imagen-radius" src="./images/two-colors.png">
                         <h4 class="fg-4 py-4">Office space decoration</h4>
-                        <span class="fg-3">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, impedit. <a>Read More</a></span>
+                        <p class="fg-3">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, impedit. <a href="">Read More</a></p>
                     </div>
-                    <div class="col-4 py-4">
+                    <div class="col-12 md:col-4 py-4 md:py-4">
                         <img class="img-fluid imagen-project imagen-radius" src="./images/pink-paper.png">
                         <h4 class="fg-4 py-4">Playground for kindergarten</h4>
-                        <span class="fg-3">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, impedit. <a>Read More</a></span>
+                        <p class="fg-3">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, impedit. <a href="">Read More</a></p>
                     </div>
-
                 </div>
             </div>
         </section>
 
+        <!--Responsive full-->
         <section class="Reviews">
             <div class="container-fluid background-light-grey">
-                <div class="row reviews-container py-12">
-                    <div class="col-3 d-flex justify-content-start align-items-center fs-2xl">
-                        <i class="bi bi-arrow-left-circle-fill icon-arrow-reviews "></i>
-                    </div>
-
-                    <div class="col-6 text-center d-flex justify-content-center flex-column">
-                        <div class="pb-4">
-                            <img class="img-fluid photo-reviews" src="images/worker.jpg">
+                <div class="container">
+                    <div class="row reviews-container py-12">
+                        <div class="col-2 md:col-3 d-flex justify-content-start align-items-center fs-2xl">
+                            <i class="bi bi-arrow-left-circle-fill icon-arrow-reviews"></i>
                         </div>
-                        <p class="fg-3 fs-lg">"Expense bed any sister depend changer off piqued one. Contented continued any happiness instantly objection yet her allowance. Use correct day new brought tedious. By come this been in. Kept easy or sons my it how about some words here done"</p>
-                        <span class="fw-bold pt-6 fg-4">Malene Visconte</span>
-                        <span class="fg-4 pt-2">General Manager - Scouter</span>
-                    </div>
 
-                    <div class="col-3 d-flex justify-content-end align-items-center fs-2xl">
-                        <i class="bi bi-arrow-right-circle-fill icon-arrow-reviews"></i>    
+                        <div class="col-8 md:col-6 text-center d-flex justify-content-center flex-column">
+                            <div class="pb-4">
+                                <img class="img-fluid photo-reviews" src="images/worker.jpg">
+                            </div>
+                            <p class="fg-3 fs-lg">"Expense bed any sister depend changer off piqued one. Contented continued any happiness instantly objection yet her allowance. Use correct day new brought tedious. By come this been in. Kept easy or sons my it how about some words here done"</p>
+                            <span class="fw-bold pt-6 fg-4">Malene Visconte</span>
+                            <span class="fg-4 pt-2">General Manager - Scouter</span>
+                        </div>
+
+                        <div class="col-2 md:col-3 d-flex justify-content-end align-items-center fs-2xl">
+                            <i class="bi bi-arrow-right-circle-fill icon-arrow-reviews"></i>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!--Responsive full-->
         <section class="ContactForm">
             <div class="container">
                 <div class="row align-items-center py-12 px-12">
-                    <div class="col-6 d-flex justify-content-center">
-                        <img class="img-fluid" src="images/office-desk-with-woman-on-side.png">
+                    <div class="d-none md:col-12 md:mb-4 md:d-flex lg:col-6 lg:mb-0 justify-content-center sections-half-image">
+                        <img class="img-fluid" src="images/desk.png">
                     </div>
-                    <div class="col-6">
+                    <div class="col-12 lg:col-6">
                         <h3 class="fg-4">Contact Us for a Quote</h3>
                         <form class="d-flex flex-column gap-4">
                             <input type="text" class="form-control color-scheme-light rounded-pill" placeholder="Enter name">
                             <input type="email" class="form-control color-scheme-light rounded-pill" placeholder="Enter email">
                             <input type="number" class="form-control color-scheme-light rounded-pill" placeholder="Enter phone">
-                            <textarea placeholder="Mensaje" class="form-control color-scheme-light"  rows="6">
-                            </textarea>
+                            <textarea placeholder="Mensaje" class="form-control color-scheme-light" rows="6"></textarea>
                             <button class="btn-solid btn-lg button-blue">Send</button>
                         </form>
                     </div>
                 </div>
             </div>
         </section>
-        <footer>
-            <div class="container-fluid background-light-grey">
-                <div class="row">
-                    <div class="col-4">
-                        <h4>About Yavin</h4>
-                        <p class="fg-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed nesciunt aliquid exercitationem earum ipsum quidem voluptates.</p>
-                    </div>
-                    <div class="col-4">
-                        <h4>Links</h4>
-                        <span class="fg-4">Important:</span>
-                        <a>Term & Conditions, Privacy Policy</a>
-                        <br>
-                        <span class="fg-4">Useful:</span>
-                        <a>Icon Library, Illustrations</a>
-                        <br>
-                        <span class="fg-4">Menu:</span>
-                        <a>Home, Details, Services, Contact</a>
-                    </div>
 
+        <!--Responsive full-->
+        <footer>
+            <div class="container-fluid background-light-grey py-12">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12 md:col-4 d-flex flex-column justify-content-center">
+                            <h4>About Yavin</h4>
+                            <p class="fg-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed nesciunt aliquid exercitationem earum ipsum quidem voluptates.</p>
+                        </div>
+                        <div class="col-12 mt-8 md:col-4 md:mt-0 d-flex flex-column justify-content-center">
+                            <h4>Links</h4>
+                            <div>
+                                <span class="fg-4">Important: </span>
+                                <a href="#">Terms & Conditions, Privacy Policy</a>
+                            </div>
+                            <div>
+                                <span class="fg-4">Useful: </span>
+                                <a href="#">Icon Library, Illustrations</a>
+                            </div>
+                            <div>
+                                <span class="fg-4">Menu: </span>
+                                <a href="#">Home, Details, Services, Contact</a>
+                            </div>
+                        </div>
+                        <div class="col-12 mt-8 md:col-4 md:mt-0 d-flex flex-column justify-content-center">
+                            <div class="container-fluid">
+                                <div class="row">
+                                    <div class="col-12 mb-3">
+                                        <i class="bi bi-facebook footer-icon fs-2xl me-4"></i>
+                                        <i class="bi bi-twitter footer-icon fs-2xl me-4"></i>
+                                        <i class="bi bi-instagram footer-icon fs-2xl me-4"></i>
+                                        <i class="bi bi-pinterest footer-icon fs-2xl"></i>
+                                    </div>
+                                    <div class="col-12">
+                                        <span class="fg-4">We would love to hear from you</span>
+                                        <a href="#">contact@site.com</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </footer>
-    </div>    
+    </div>
+
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 </body>
 </html>
